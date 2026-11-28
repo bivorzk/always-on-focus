@@ -1,12 +1,12 @@
 // ==UserScript==
-// @name          Always on focus
+// @name          Always on FocusRedmentaFix
 // @namespace     https://github.com/daijro/always-on-focus
 // @author        daijro
 // @version       2.0.0
 // @description   Prevents websites from knowing that you switched tabs or unfocused the window
 // @match         *://*/*
-// @updateURL     https://github.com/daijro/always-on-focus/raw/main/alwaysonfocus.user.js
-// @downloadURL   https://github.com/daijro/always-on-focus/raw/main/alwaysonfocus.user.js
+// @updateURL     https://raw.githubusercontent.com/bivorzk/always-on-focus/main/alwaysonfocus.user.js
+// @downloadURL   https://raw.githubusercontent.com/bivorzk/always-on-focus/main/alwaysonfocus.user.js
 // @run-at        document-start
 // @grant         none
 // ==/UserScript==
