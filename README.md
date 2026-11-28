@@ -18,11 +18,13 @@ Userscript to trick websites into thinking the tab is always on focus
 
 Always on focus is a lightweight userscript that prevents websites from knowing that you switched tabs or unfocused the window. This is a fork of [this userscript](https://userscripts-mirror.org/scripts/review/177284) that adds these:
 
-- Disables the [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API)
+- Overrides the [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API)
 
-- Disables the `window.onblur()` event and and sets `window.hasFocus()` and `window.onFocus()` to always true ([Ex.](https://www.codingwithjesse.com/demo/2007-05-16-detect-browser-window-focus/))
+- Reports the document as visible and reports `document.hasFocus()` as always true
 
-- Removes the `visibilitychange` and `blur` event listeners ([Ex.](http://daniemon.com/tech/webapps/page-visibility/))
+- Blocks visibility, window blur/focus, pointer leave, and mouse leave events at the capture phase
+
+- Keeps normal focus and hover behavior for interactive controls, links, editable areas, and descendants
 
 
 #### Example:
